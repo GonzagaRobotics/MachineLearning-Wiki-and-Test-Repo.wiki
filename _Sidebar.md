@@ -9,3 +9,4 @@
 * [Machine Learning Model](https://github.com/GU-RoboSub-Machine-Learning/MachineLearning-Wiki-Repo-Test-Repo/wiki/Machine-Learning-Model)
 
 **Integration**
+* [Integration Process](https://github.com/GU-RoboSub-Machine-Learning/MachineLearning-Wiki-Repo-Test-Repo/wiki/Integration-Process)
