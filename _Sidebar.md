@@ -5,5 +5,5 @@
 * [ROS Models](https://github.com/GU-RoboSub-Machine-Learning/MachineLearning-Wiki-Repo-Test-Repo/wiki/ROS-Models)
 
 **Machine Learning**
-
+* [Machine Learning Model](https://github.com/GU-RoboSub-Machine-Learning/MachineLearning-Wiki-Repo-Test-Repo/wiki/Machine-Learning-Model)
 **Integration**
