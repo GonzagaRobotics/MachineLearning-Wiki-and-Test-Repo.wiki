@@ -1,0 +1,1 @@
+### Objective: To make a simple project where we have a box model that moves. The point of this project to develop understanding of how the Gazebo and ROS environment works. 
