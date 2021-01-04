@@ -1,5 +1,6 @@
 **Home**
 * [Home](https://github.com/GU-RoboSub-Machine-Learning/MachineLearning-Wiki-Repo-Test-Repo/wiki)
+* [Proof of Concept](https://github.com/GU-RoboSub-Machine-Learning/MachineLearning-Wiki-and-Test-Repo/wiki/Small-Proof-of-Concept)
 
 **Gazebo**
 * [Gazebo Simulations](https://github.com/GU-RoboSub-Machine-Learning/MachineLearning-Wiki-Repo-Test-Repo/wiki/Simulation-Worlds)
